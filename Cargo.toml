@@ -1,0 +1,9 @@
+[package]
+name = "poly-verifier"
+version = "0.1.0"
+edition = "2021"
+description = "A simple library to verify serial numbers for a given software identified by a given string with an expiration date. For simple protection, offline usage, without keypairs, and no others dependencies."
+homepage = "http://www.helve.fr"
+repository = "https://github.com/ludoprgrm/poly-verifier"
+readme = "readme.txt"
+license = "MIT OR Apache-2.0"
